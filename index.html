@@ -1,32 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-<title>Page Title</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng Đăng ký Môn thi</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        table {
+            width: 80%; /* Chiều rộng bảng */
+            margin: 20px auto; /* Căn giữa bảng */
+            border-collapse: collapse; /* Gộp các đường viền lại */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2; /* Màu nền cho hàng chẵn */
+        }
+        tr:hover {
+            background-color: #ddd; /* Hiệu ứng khi di chuột qua hàng */
+        }
+    </style>
 </head>
-<meta charset="utf-8">
 <body>
-<h2 style="color:blue">DANH SÁCH CÁC MÓN ĂN </h2>
-<hr>
-<ul>
-<li>KHAI VỊ
-<ol>
-<li>Súp cua  </li>
-<li>Gỏi bò bóp thấu</li>
-</ol>
-<li> MÓN ĂN CHÍNH 
-<ol>
-<li>Tôm chiên giòn sốt me</li>
-<li> Gà hấp lá chanh+xôi </li>
-<li>Bò nhúng giấm</li>
-<li> Lẩu hải sản + Bún tươi </li>
-</ol>
-<li> MÓN TRÁNG MIỆNG
-<ol>
-<li>Panna cotta</li>
-<li>Sữa chua trái cây</li>
-</ol>
-</hr>
- </ul>
+
+    <h1>📝 BẢNG ĐĂNG KÝ MÔN THI</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>MÔN THI</th>
+                <th>MÃ MÔN</th>
+                <th>BUỔI THI</th>
+                <th>THỜI LƯỢNG</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Toán</td>
+                <td>T01</td>
+                <td>Sáng thứ Hai</td>
+                <td>90 phút</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ngữ văn</td>
+                <td>NV02</td>
+                <td>Chiều thứ Hai</td>
+                <td>120 phút</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Lịch sử</td>
+                <td>LS03</td>
+                <td>Sáng thứ Ba</td>
+                <td>60 phút</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Kinh tế Pháp luật</td>
+                <td>KTPL04</td>
+                <td>Chiều thứ Ba</td>
+                <td>60 phút</td>
+            </tr>
+        </tbody>
+    </table>
+
 </body>
 </html>
-
